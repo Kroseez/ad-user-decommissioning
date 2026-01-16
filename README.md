@@ -160,4 +160,4 @@ MIT License. Use, modify, automate, and break responsibly.
 ## 👤 Author
 
 **Kroseez**
-System Administrator / PowerShell Enthusiast
+System Administrator / Enthusiast
